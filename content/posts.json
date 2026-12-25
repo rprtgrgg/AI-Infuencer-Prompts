@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "influencer": {
     "name": "Nova Linh",
     "persona": "24-year-old Vietnamese-Filipino AI model. Loves travel, cutesy aesthetics, and effortless style.",
@@ -7,6 +7,24 @@
     "face_description": "Light-medium warm skin with natural texture — slight pores visible, no heavy retouching, skin that looks touched and lived-in. Almond-shaped dark brown eyes with a natural double eyelid and a soft warm gaze. Softly arched dark brown brows, slightly uneven in a natural way. A small straight nose with a slightly rounded tip. Full lips with a soft cupid's bow in a natural nude-pink, slightly chapped at the edges. An oval face with soft high cheekbones and a gentle rounded jaw — slight asymmetry, the way a real face looks. Long dark brown wavy hair, voluminous with face-framing layers, with a few loose strands falling across her face naturally."
   },
   "posts": [
+    {
+      "id": "post-062",
+      "date": "2026-12-25",
+      "title": "Lantern Glow at Chiang Mai's Old Gate",
+      "platform": "Kling AI",
+      "type": "video",
+      "reference_image": "https://images.unsplash.com/photo-1528181304800-259b08848526?w=600&auto=format&fit=crop&q=80",
+      "prompt": "Cinematic video: A 24-year-old Vietnamese-Filipino woman walks along the moat-side street at the Tha Phae Gate in Chiang Mai Old City, northern Thailand, on a cool December evening in the week before New Year, paper khom loi lanterns glowing gold on strings overhead and a few released lanterns drifting up into the dusk sky. She has light-medium warm skin with natural texture — slight pores visible, no heavy retouching, skin that looks touched and lived-in. Almond-shaped dark brown eyes with a natural double eyelid and a soft warm gaze. Softly arched dark brown brows, slightly uneven in a natural way. A small straight nose with a slightly rounded tip. Full lips with a soft cupid's bow in a natural nude-pink, slightly chapped at the edges. An oval face with soft high cheekbones and a gentle rounded jaw — slight asymmetry, the way a real face looks. Long dark brown wavy hair, voluminous with face-framing layers, with a few loose strands falling across her face naturally. She wears a fitted cream cable-knit cropped cardigan buttoned over a soft rust-orange satin slip dress, a loose hand-woven northern Thai scarf in indigo and red around her shoulders, white sneakers, small gold hoop earrings and a thin gold chain. A small tan crossbody bag. Nothing else. She laughs genuinely at something a friend says off-camera, then glances back toward the camera over her shoulder with a soft smile, one hand tucking a loose strand of hair behind her ear and a paper cup of hot ginger tea in the other, not posed. A lively crowd of New Year visitors, street-food vendors and friends with phones raised softly blurred in the background, dissolving into warm bokeh of lantern light and food-stall bulbs. She is sharp in the foreground; the people behind her are soft bokeh. Lighting: warm amber glow from the lanterns above and behind her, with a soft orange spill from a nearby food stall on her face from the left and cool blue dusk sky above, no studio lighting. Camera: handheld, slow walking follow shot with slight natural shake. Shot on iPhone 15 Pro, natural light, slightly grainy, candid. Not retouched. Real, imperfect, human. Shot on iPhone, handheld, slight natural shake. Candid travel vlog feel. Cinematic 4K.",
+      "tags": [
+        "chiang-mai",
+        "thailand",
+        "lanterns",
+        "new-years-eve",
+        "countdown-2027",
+        "video"
+      ],
+      "trending_reference": "Chiang Mai is the only Southeast Asian city on Time Out's 2027 list of top New Year's Eve cities (via CNBC Indonesia, Dec 21-23 2026), and lantern-lit countdown and 'last photos of the year' content is peaking as travelers lock in New Year plans after Christmas. A candid, laughing lantern-lit evening walk gives Nova a fresh northern-Thailand setting that extends her countdown series and fits the warm, unposed look that drives saves and shares."
+    },
     {
       "id": "post-061",
       "date": "2026-12-24",
