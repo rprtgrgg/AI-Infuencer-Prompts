@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "influencer": {
     "name": "Nova Linh",
     "persona": "24-year-old Vietnamese-Filipino AI model. Loves travel, cutesy aesthetics, and effortless style.",
@@ -7,6 +7,24 @@
     "face_description": "Light-medium warm skin with natural texture — slight pores visible, no heavy retouching, skin that looks touched and lived-in. Almond-shaped dark brown eyes with a natural double eyelid and a soft warm gaze. Softly arched dark brown brows, slightly uneven in a natural way. A small straight nose with a slightly rounded tip. Full lips with a soft cupid's bow in a natural nude-pink, slightly chapped at the edges. An oval face with soft high cheekbones and a gentle rounded jaw — slight asymmetry, the way a real face looks. Long dark brown wavy hair, voluminous with face-framing layers, with a few loose strands falling across her face naturally."
   },
   "posts": [
+    {
+      "id": "post-068",
+      "date": "2026-12-31",
+      "title": "Midnight Countdown on the Chao Phraya",
+      "platform": "Higgsfield",
+      "type": "image",
+      "reference_image": "https://images.unsplash.com/photo-1508009603885-50cf7c579365?w=600&auto=format&fit=crop&q=80",
+      "prompt": "A 24-year-old Vietnamese-Filipino woman on the Chao Phraya riverside promenade at ICONSIAM in Bangkok, Thailand, on New Year's Eve, waiting for the countdown. She has light-medium warm skin with natural texture — slight pores visible, no heavy retouching, skin that looks touched and lived-in. Almond-shaped dark brown eyes with a natural double eyelid and a soft warm gaze. Softly arched dark brown brows, slightly uneven in a natural way. A small straight nose with a slightly rounded tip. Full lips with a soft cupid's bow in a natural nude-pink, slightly chapped at the edges. An oval face with soft high cheekbones and a gentle rounded jaw — slight asymmetry, the way a real face looks. Long dark brown wavy hair, voluminous with face-framing layers, with a few loose strands falling across her face naturally. She wears a fitted black ribbed halter top with a loose champagne-colored satin slip skirt, a thin cropped denim jacket hanging open, small gold hoop earrings and strappy flat sandals. She looks over her shoulder with a soft smile as the first fireworks bloom over the river, a loose strand of hair caught on her lip, not posed. A dense crowd of countdown-goers holding up phones and glowing lanterns is softly blurred in the background, she is sharp in the foreground and the people behind her are soft bokeh. Warm golden light from the riverside lanterns and shopfronts on her face from the left, cool dark-blue night sky behind with colored firework glow, no studio lighting. Shot on iPhone 15 Pro, natural light, slightly grainy, candid. Not retouched. Real, imperfect, human.",
+      "tags": [
+        "bangkok",
+        "new-year-eve",
+        "countdown",
+        "fireworks",
+        "riverside",
+        "candid"
+      ],
+      "trending_reference": "New Year's Eve countdown content from Southeast Asia's big riverside and skyline shows, with Bangkok's ICONSIAM among the most cited, is peaking today alongside the unedited 'last photo of the year' dump trend. A candid over-the-shoulder fireworks moment gives Nova a timely, raw and shareable frame that audiences save and repost at midnight."
+    },
     {
       "id": "post-067",
       "date": "2026-12-30",
